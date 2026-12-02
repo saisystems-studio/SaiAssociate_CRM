@@ -1,0 +1,233 @@
+
+/* =========================================
+   SAI ASSOCIATE CRM
+   COMPACT DASHBOARD HEADER
+========================================= */
+
+.crm-header {
+    width: 100%;
+    height: 48px;
+    min-height: 48px;
+
+    background: #ffffff;
+
+    border-bottom: 1px solid #eee7e3;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 0 18px;
+
+    box-sizing: border-box;
+
+    gap: 15px;
+}
+
+/* =========================================
+   WELCOME SECTION
+========================================= */
+
+.header-welcome {
+    min-width: 0;
+}
+
+.header-welcome h2 {
+    margin: 0;
+
+    color: #49352f;
+
+    font-size: 14px;
+    font-weight: 700;
+
+    line-height: 1.3;
+}
+
+.header-welcome p {
+    margin: 2px 0 0;
+
+    color: #96776b;
+
+    font-size: 10px;
+    font-weight: 400;
+}
+
+/* =========================================
+   RIGHT SECTION
+========================================= */
+
+.header-right {
+    display: flex;
+    align-items: center;
+
+    gap: 18px;
+
+    flex-shrink: 0;
+}
+
+/* =========================================
+   EMPLOYEE DETAILS
+========================================= */
+
+.header-employee {
+    display: flex;
+    align-items: center;
+
+    gap: 9px;
+
+    color: #49352f;
+
+    font-size: 13px;
+    font-weight: 600;
+}
+
+/* EMPLOYEE AVATAR */
+
+.employee-avatar {
+    width: 26px;
+    height: 26px;
+
+    min-width: 26px;
+
+    border-radius: 50%;
+
+    background: #f5d6c9;
+    color: #68483c;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 13px;
+    font-weight: 700;
+}
+
+/* =========================================
+   LOGOUT BUTTON
+========================================= */
+
+.header-logout {
+    padding: 5px 14px;
+
+    background: #e58d79;
+    color: #ffffff;
+
+    border: none;
+    border-radius: 7px;
+
+    font-family: inherit;
+
+    font-size: 12px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: background 0.2s ease;
+}
+
+.header-logout:hover {
+    background: #d87565;
+}
+
+/* =========================================
+   TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 900px) {
+
+    .crm-header {
+        padding: 0 18px;
+    }
+
+    .header-right {
+        gap: 12px;
+    }
+
+    .header-welcome h2 {
+        font-size: 16px;
+    }
+
+}
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 600px) {
+
+    .crm-header {
+        height: auto;
+        min-height: 65px;
+
+        padding: 12px 14px;
+
+        gap: 10px;
+    }
+
+    .header-welcome h2 {
+        font-size: 14px;
+    }
+
+    .header-welcome p {
+        font-size: 10px;
+    }
+
+    .header-right {
+        gap: 9px;
+    }
+
+    .header-employee {
+        gap: 6px;
+        font-size: 11px;
+    }
+
+    .employee-avatar {
+        width: 30px;
+        height: 30px;
+        min-width: 30px;
+
+        font-size: 11px;
+    }
+
+    .header-logout {
+        padding: 8px 12px;
+        font-size: 11px;
+    }
+
+}
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 380px) {
+
+    .crm-header {
+        padding: 10px;
+        gap: 6px;
+    }
+
+    .header-welcome h2 {
+        font-size: 12px;
+    }
+
+    .header-welcome p {
+        font-size: 9px;
+    }
+
+    .header-employee {
+        font-size: 10px;
+    }
+
+    .employee-avatar {
+        width: 27px;
+        height: 27px;
+        min-width: 27px;
+    }
+
+    .header-logout {
+        padding: 7px 9px;
+        font-size: 10px;
+    }
+
+}

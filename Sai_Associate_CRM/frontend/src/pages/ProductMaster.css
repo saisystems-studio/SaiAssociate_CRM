@@ -1,0 +1,519 @@
+
+/* ================================
+   PRODUCT MASTER PAGE
+================================ */
+
+.product-master-page {
+    width: 100%;
+    padding: 18px;
+    box-sizing: border-box;
+    color: #333;
+    font-family: inherit;
+}
+
+.product-page-heading {
+    margin-bottom: 18px;
+}
+
+.product-page-heading h2 {
+    margin: 0 0 5px;
+    font-size: 20px;
+    font-weight: 600;
+    color: #333;
+}
+
+.product-page-heading p {
+    margin: 0;
+    font-size: 12px;
+    color: #777;
+}
+
+/* ================================
+   PRODUCT FORM CARD
+================================ */
+
+.product-form-card,
+.product-table-card {
+    width: 100%;
+    background: #fff;
+    border-radius: 8px;
+    padding: 18px;
+    margin-bottom: 18px;
+    box-sizing: border-box;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.product-form-card h3,
+.product-table-heading h3 {
+    margin: 0;
+    font-size: 15px;
+    font-weight: 600;
+    color: #333;
+}
+
+.product-form {
+    margin-top: 16px;
+}
+
+.product-input-area {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.product-form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.product-form-group label {
+    font-size: 12px;
+    font-weight: 600;
+    color: #444;
+}
+
+.product-form-group label span {
+    color: #e05b5b;
+}
+
+.product-form-group input,
+.product-form-group select {
+    width: 100%;
+    height: 36px;
+    padding: 0 10px;
+    border: 1px solid #d8d8d8;
+    border-radius: 5px;
+    outline: none;
+    background: #fff;
+    color: #333;
+    font-family: inherit;
+    font-size: 12px;
+    box-sizing: border-box;
+}
+
+/* Peach input focus */
+
+.product-form-group input:focus,
+.product-form-group select:focus {
+    border-color: #e88e79;
+    box-shadow: 0 0 0 2px rgba(232, 142, 121, 0.12);
+}
+
+.product-form-group input:disabled,
+.product-form-group select:disabled {
+    background: #f4f4f4;
+    cursor: not-allowed;
+}
+
+/* ================================
+   FORM BUTTONS
+================================ */
+
+.product-form-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 18px;
+}
+
+.product-form-actions button,
+.product-popup-actions button {
+    min-width: 85px;
+    height: 34px;
+    padding: 0 15px;
+    border: none;
+    border-radius: 5px;
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+/* Save and Update - Peach */
+
+.product-save-btn {
+    background: #e88e79;
+    color: #fff;
+}
+
+.product-save-btn:hover {
+    background: #d97964;
+}
+
+.product-cancel-btn {
+    background: #eeeeee;
+    color: #444;
+}
+
+.product-cancel-btn:hover {
+    background: #dedede;
+}
+
+.product-form-actions button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* ================================
+   SUCCESS AND ERROR MESSAGES
+================================ */
+
+.product-success-message,
+.product-error-message {
+    margin-top: 12px;
+    padding: 9px 12px;
+    border-radius: 5px;
+    font-size: 12px;
+}
+
+.product-success-message {
+    color: #247a45;
+    background: #e9f7ee;
+}
+
+.product-error-message {
+    color: #c0392b;
+    background: #fdeeee;
+}
+
+/* ================================
+   PRODUCT TABLE
+================================ */
+
+.product-table-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.product-table-heading span {
+    font-size: 12px;
+    color: #777;
+}
+
+.product-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+}
+
+.product-table {
+    width: 100%;
+    min-width: 580px;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.product-table thead {
+    background: #fff1ed;
+}
+
+.product-table th {
+    padding: 11px 12px;
+    font-size: 12px;
+    font-weight: 600;
+    color: #765448;
+    white-space: nowrap;
+}
+
+.product-table td {
+    padding: 10px 12px;
+    border-bottom: 1px solid #eeeeee;
+    font-size: 12px;
+    color: #444;
+}
+
+.product-table tbody tr:hover {
+    background: #fffaf8;
+}
+
+.product-no-data {
+    text-align: center !important;
+    padding: 25px !important;
+    color: #888 !important;
+}
+
+/* ================================
+   EDIT AND DELETE BUTTONS
+================================ */
+
+.product-action-buttons {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+}
+
+.product-action-buttons button {
+    min-width: 52px;
+    height: 27px;
+    padding: 0 9px;
+    border: none;
+    border-radius: 4px;
+    font-family: inherit;
+    font-size: 11px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+/* Edit - Light Peach */
+
+.product-edit-btn {
+    background: #fbe5df;
+    color: #bd624e;
+}
+
+.product-edit-btn:hover {
+    background: #f5d4ca;
+}
+
+/* Delete - Light Red */
+
+.product-delete-btn {
+    background: #fde8e6;
+    color: #c0392b;
+}
+
+.product-delete-btn:hover {
+    background: #f8d4d0;
+}
+
+/* ================================
+   PAGINATION
+================================ */
+
+.product-pagination {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 18px;
+}
+
+.product-pagination span {
+    font-size: 12px;
+    color: #555;
+}
+
+.product-pagination button {
+    height: 30px;
+    padding: 0 12px;
+    border: 1px solid #f0c8bd;
+    border-radius: 4px;
+    background: #fff;
+    color: #bd624e;
+    font-family: inherit;
+    font-size: 11px;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.product-pagination button:hover:not(:disabled) {
+    background: #e88e79;
+    border-color: #e88e79;
+    color: #fff;
+}
+
+.product-pagination button:disabled {
+    opacity: 0.45;
+    cursor: not-allowed;
+}
+
+/* ================================
+   LOADING
+================================ */
+
+.product-loading {
+    padding: 25px;
+    text-align: center;
+    font-size: 12px;
+    color: #777;
+}
+
+/* ================================
+   DELETE CONFIRMATION POPUP
+================================ */
+
+.product-popup-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 15px;
+    background: rgba(0, 0, 0, 0.4);
+}
+
+.product-delete-popup {
+    width: 100%;
+    max-width: 350px;
+    padding: 22px;
+    border-radius: 9px;
+    background: #fff;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.15);
+    box-sizing: border-box;
+}
+
+.product-delete-popup h3 {
+    margin: 0 0 10px;
+    font-size: 16px;
+    color: #333;
+}
+
+.product-delete-popup p {
+    margin: 0;
+    font-size: 12px;
+    line-height: 1.6;
+    color: #666;
+}
+
+.product-popup-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 9px;
+    margin-top: 20px;
+}
+
+.product-confirm-delete-btn {
+    background: #d9534f;
+    color: #fff;
+}
+
+.product-confirm-delete-btn:hover {
+    background: #c9302c;
+}
+
+/* ================================
+   TABLET RESPONSIVE
+================================ */
+
+@media (max-width: 768px) {
+    .product-master-page {
+        padding: 14px;
+    }
+
+    .product-input-area {
+        grid-template-columns: 1fr;
+        gap: 14px;
+    }
+
+    .product-form-card,
+    .product-table-card {
+        padding: 15px;
+    }
+}
+
+/* ================================
+   MOBILE RESPONSIVE
+================================ */
+
+@media (max-width: 480px) {
+    .product-master-page {
+        padding: 10px;
+    }
+
+    .product-page-heading h2 {
+        font-size: 18px;
+    }
+
+    .product-page-heading p {
+        font-size: 11px;
+    }
+
+    .product-form-card,
+    .product-table-card {
+        padding: 12px;
+        border-radius: 6px;
+    }
+
+    .product-form-card h3,
+    .product-table-heading h3 {
+        font-size: 14px;
+    }
+
+    .product-table-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .product-form-actions {
+        gap: 8px;
+    }
+
+    .product-form-actions button {
+        flex: 1;
+    }
+
+    .product-pagination {
+        gap: 8px;
+    }
+
+    .product-pagination button {
+        padding: 0 9px;
+    }
+
+    .product-popup-actions {
+        flex-direction: column;
+    }
+
+    .product-popup-actions button {
+        width: 100%;
+    }
+}
+
+/* ================================
+   PRODUCT ACTION ICONS
+================================ */
+
+.product-action-buttons {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.product-icon-btn {
+    width: 34px;
+    height: 34px;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    border: none;
+    border-radius: 6px;
+
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.product-icon-btn svg {
+    width: 17px;
+    height: 17px;
+}
+
+/* EDIT ICON - PEACH */
+
+.product-edit-icon {
+    background: #FBE5DF;
+    color: #A8755D;
+}
+
+.product-edit-icon:hover {
+    background: #EFC9BC;
+}
+
+/* DELETE ICON - LIGHT RED */
+
+.product-delete-icon {
+    background: #FDE8E6;
+    color: #C0392B;
+}
+
+.product-delete-icon:hover {
+    background: #F8D4D0;
+}

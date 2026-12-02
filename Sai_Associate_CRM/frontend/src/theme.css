@@ -1,0 +1,94 @@
+/* =========================================================
+   SAI ASSOCIATE CRM - SHARED PAGE THEME
+   Loaded last so every page uses the same size, colour,
+   font, spacing and control height.
+========================================================= */
+
+.dashboard-content {
+    --ink: #3f2d27;
+    --muted: #8a7167;
+    --line: #eadfd9;
+    --accent: #a8755d;
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-size: 13px;
+    color: var(--ink);
+}
+
+/* Page wrapper: same width and padding for every page */
+.dashboard-content .customer-master-page,
+.dashboard-content .group-master-page,
+.dashboard-content .product-master-page,
+.dashboard-content .service-master-page,
+.dashboard-content .staff-page,
+.dashboard-content .task-page,
+.dashboard-content .dashboard-page {
+    width: 100%;
+    max-width: 1280px;
+    margin: 0 auto !important;
+    padding: 4px 0 24px !important;
+    background: transparent;
+    color: var(--ink);
+    font-family: inherit;
+    box-sizing: border-box;
+}
+
+/* Page titles */
+.dashboard-content .customer-page-heading h1,
+.dashboard-content .group-page-heading h1,
+.dashboard-content .product-page-heading h1,
+.dashboard-content .product-page-heading h2,
+.dashboard-content .service-page-heading h1,
+.dashboard-content .staff-page > h1,
+.dashboard-content .staff-page-heading h1,
+.dashboard-content .task-page h1,
+.dashboard-content .dashboard-page h1 {
+    margin: 0 !important;
+    font-size: 19px !important;
+    font-weight: 700 !important;
+    line-height: 1.25;
+    color: var(--ink) !important;
+}
+
+/* Page sub-titles */
+.dashboard-content .customer-page-heading p,
+.dashboard-content .group-page-heading p,
+.dashboard-content .product-page-heading p,
+.dashboard-content .service-page-heading p,
+.dashboard-content .staff-page-heading p,
+.dashboard-content .dashboard-page p {
+    margin: 2px 0 0 !important;
+    font-size: 12px !important;
+    color: var(--muted) !important;
+}
+
+.dashboard-content .customer-page-heading,
+.dashboard-content .group-page-heading,
+.dashboard-content .product-page-heading,
+.dashboard-content .service-page-heading,
+.dashboard-content .staff-page-heading { margin-bottom: 12px !important; }
+
+/* Card titles */
+.dashboard-content :is(.customer-form-card, .customer-table-card, .group-form-card, .group-table-card,
+    .product-form-card, .product-table-card, .service-form-card, .service-table-card) :is(h2, h3) {
+    font-size: 13px !important;
+    font-weight: 700 !important;
+    color: var(--ink) !important;
+}
+
+/* Form controls: one height and font everywhere */
+.dashboard-content :is(input, select, textarea, button) { font-family: inherit; }
+.dashboard-content :is(input:not([type="checkbox"]):not([type="radio"]):not([type="file"]), select) {
+    height: 32px;
+    font-size: 12.5px;
+    color: var(--ink);
+}
+.dashboard-content textarea { font-size: 12.5px; color: var(--ink); }
+.dashboard-content :is(input, select, textarea)::placeholder { color: #b3a299; }
+
+/* Buttons: same brown as the active menu */
+.dashboard-content :is(.customer-page, .group-master-page, .product-master-page, .service-master-page, .staff-page)
+    button[type="submit"]:not(.secondary) { font-size: 12.5px; }
+
+/* Tables inside master pages */
+.dashboard-content table { font-size: 12px; }
+.dashboard-content table th { font-size: 11px; font-weight: 700; color: var(--muted); }
